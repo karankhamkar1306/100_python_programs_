@@ -83,14 +83,59 @@ Notebook file names are numbered in the order you should work through them, cont
 | 18 | [Function Arguments and Scope](notebooks/18_Function_Arguments_and_Scope.ipynb) | Keyword and default arguments, `*args`/`**kwargs`, scope, mutable defaults |
 | 19 | [Recursion and Function Design](notebooks/19_Recursion_and_Function_Design.ipynb) | Recursion (optional), small single-purpose functions, decomposing programs |
 
-Levels 3 to 10 are coming.
+### Level 3 · Practical Python
+
+Needs `uv sync --group level3`.
+
+| # | Notebook | What you learn |
+|---|---|---|
+| 20 | [Errors and Debugging](notebooks/20_Errors_and_Debugging.ipynb) | Kinds of errors, reading tracebacks, a debugging method, `assert` |
+| 21 | [Exception Handling](notebooks/21_Exception_Handling.ipynb) | `try`, `except`, `else`, `finally`, `raise` |
+| 22 | [Testing Your Code](notebooks/22_Testing_Your_Code.ipynb) | `assert`, `pytest`, edge cases, writing tests first |
+| 23 | [Files and Paths](notebooks/23_Files_and_Paths.ipynb) | Reading and writing files, `pathlib`, missing files |
+| 24 | [Modules and the Standard Library](notebooks/24_Modules_and_the_Standard_Library.ipynb) | `import`, your own modules, a tour of useful modules |
+| 25 | [Working with Data Formats](notebooks/25_Working_with_Data_Formats.ipynb) | CSV, JSON, a first look at web APIs |
+| 26 | [Environments and Scripts](notebooks/26_Environments_and_Scripts.ipynb) | Virtual environments, `uv`, scripts, `sys.argv`, multi-file programs |
+
+### Level 4 · Idiomatic Python and OOP
+
+Needs `uv sync --group level4`.
+
+| # | Notebook | What you learn |
+|---|---|---|
+| 27 | [Comprehensions and Generators](notebooks/27_Comprehensions_and_Generators.ipynb) | List, dict and set comprehensions, generator expressions, `yield` |
+| 28 | [Functional Tools and Sorting](notebooks/28_Functional_Tools_and_Sorting.ipynb) | Functions as values, `lambda`, `key=`, `map`/`filter`, `any`/`all` |
+| 29 | [Classes and Objects](notebooks/29_Classes_and_Objects.ipynb) | `__init__`, `self`, methods, instance vs. class attributes |
+| 30 | [Inheritance and Composition](notebooks/30_Inheritance_and_Composition.ipynb) | Subclasses, `super()`, polymorphism, custom exceptions, composition |
+| 31 | [Special Methods and Dataclasses](notebooks/31_Special_Methods_and_Dataclasses.ipynb) | `__repr__`, `__eq__`, operators, `@dataclass`, `@property` |
+| 32 | [Project: Text Adventure](notebooks/32_Project_Text_Adventure_or_Game.ipynb) | The **Level 4 project**: a game built from cooperating classes |
+
+### Level 5 · Python for Data
+
+Needs `uv sync --group level5`. Notebooks 35 to 42 download small datasets from the [UCI Machine Learning Repository](https://archive.ics.uci.edu/datasets) the first time they run, so you need an internet connection once for each dataset.
+
+| # | Notebook | What you learn |
+|---|---|---|
+| 33 | [NumPy](notebooks/33_NumPy.ipynb) | Arrays, vectorised maths, broadcasting, masks, simulation |
+| 34 | [Matplotlib](notebooks/34_Matplotlib.ipynb) | Line, scatter, bar and histogram plots; labels, subplots, saving |
+| 35 | [pandas: Series and DataFrames](notebooks/35_Pandas_Series_and_DataFrames.ipynb) | Tables with labelled columns, loading and saving, a first look at data |
+| 36 | [pandas: Selecting and Filtering](notebooks/36_Pandas_Selecting_and_Filtering.ipynb) | `loc`, `iloc`, conditions, sorting, changing values safely |
+| 37 | [pandas: Cleaning and Transforming](notebooks/37_Pandas_Cleaning_and_Transforming.ipynb) | Missing values, duplicates, types, text and dates |
+| 38 | [pandas: GroupBy and Aggregation](notebooks/38_Pandas_GroupBy_and_Aggregation.ipynb) | Split, apply, combine; pivot tables |
+| 39 | [pandas: Combining and Reshaping](notebooks/39_Pandas_Combining_and_Reshaping.ipynb) | `concat`, `merge`, wide and long data |
+| 40 | [pandas: Time Series](notebooks/40_Pandas_Time_Series.ipynb) | Date indexes, resampling, rolling windows, gaps |
+| 41 | [Exploring and Visualizing Data](notebooks/41_Exploring_and_Visualizing_Data.ipynb) | An exploration workflow, correlation, outliers, honest charts |
+| 42 | [Project: Data Analysis](notebooks/42_Project_Data_Analysis.ipynb) | The **Level 5 project**: when is a motorway busy, and what affects it? |
+
+Levels 6 to 10 are coming.
 
 ## How the notebooks work
 
 Every notebook has the same shape: learning goals, why the idea matters, short explanations with runnable examples, a section on common mistakes, graded exercises (warm-up, practice, stretch) and a recap.
 
 - **Run cells one at a time** with `Shift + Enter`. Some cells are marked *"⚠️ Expected to fail"*: they show an error on purpose so you learn to read it, and *Run All* will stop there.
-- **Exercises check themselves.** Write your answer in the starter cell and run it, then run the check cell below it. `check(answer, expected)` compares a value; `check_output(expected_text)` re-runs your most recent code cell and compares what it prints (supplying `input()` answers for you where needed). Both live in [`src/course_tools.py`](src/course_tools.py).
+- **Exercises check themselves.** Write your answer in the starter cell and run it, then run the check cell below it. `check(answer, expected)` compares a value; `check_output(expected_text)` re-runs your most recent code cell and compares what it prints (supplying `input()` answers for you where needed). Later notebooks add a few more, for checking errors, tests and scripts. In Level 5, `check` also compares arrays and tables, and `check_plot` looks at the data and labels on a chart (not its colours or readability). All live in [`src/course_tools.py`](src/course_tools.py).
+- **Some notebooks create files.** They go in `notebooks/work/`, which you can delete at any time. Made-up sample data is in `notebooks/data/`; downloaded datasets are kept in `notebooks/work/datasets/`. If a dataset file goes missing or gets changed, delete that dataset's folder there and rerun the cell to download it again.
 - **Try before you peek.** If a hint is offered, open it only after you've tried.
 
 ## License
