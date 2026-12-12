@@ -1,0 +1,5 @@
+print("A     B     A and B")
+print(True, True, " ", True and True)
+print(True, False, "", True and False)
+print(False, True, "", False and True)
+print(False, False, "", False and False)
